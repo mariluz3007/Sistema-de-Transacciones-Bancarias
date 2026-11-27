@@ -1,0 +1,3 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}\\banco23\\backend\\venv\\Scripts\\python.exe"
+}
